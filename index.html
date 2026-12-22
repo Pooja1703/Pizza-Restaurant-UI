@@ -1,328 +1,445 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Pizza Restaurant</title>
+    <title>Pizza Restaurant | Fresh & Delicious Pizza</title>
 
-    <meta name="description" content="Pizza restaurant with delicious food and great service">
+    <meta name="description" content="Enjoy delicious handcrafted pizzas made with fresh ingredients at Pizza Restaurant.">
 
     <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3132/3132693.png">
 
     <link rel="stylesheet" href="styles.css">
 
-    <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
 
-    <!-- Header -->
-
-    <header>
-        <nav aria-label="Main navigation">
-
-            <div class="logo">
-                Pizza Restaurant
-            </div>
-
-            <div class="links">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#menu">Menu</a>
-                <a href="#gallery">Gallery</a>
-                <a href="#find">Find Us</a>
-            </div>
-
-            <div class="social">
-                <a href="#">Instagram</a>
-                <a href="#">Facebook</a>
-            </div>
-
-        </nav>
-    </header>
-
-
-    <!-- Main -->
-
-    <main>
-
-        <!-- Home -->
-
-        <section id="home" class="banner">
-
-            <div class="banner-text">
-
-                <h1>Pizza Restaurant</h1>
-
-                <p>
-                    Enjoy delicious pizzas made with fresh ingredients.
-                </p>
-
-                <a href="#menu">View Menu</a>
-
-            </div>
-
-        </section>
-
-
-        <!-- About Us -->
-
-        <section id="about" class="about">
-
-            <div class="about-text">
-
-                <h2>About Us</h2>
-
-                <p>
-                    Welcome to our Pizza Restaurant. We serve fresh and
-                    delicious pizzas made with quality ingredients.
-                    Our goal is to give our customers great food and
-                    a wonderful dining experience.
-                </p>
-
-            </div>
-
-            <div class="about-image">
-
-                <img src="https://www.southernliving.com/thmb/neXdkcBhnuLrIuF30-ZJ8GYVr-E=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Supreme_Pizza_006-3b04db62117d404e9c37b126d7a7f0a2.jpg"
-                     alt="Fresh pizza on a table">
-
-            </div>
-
-        </section>
-
-
-        <!-- Menu -->
-
-        <section id="menu" class="menu">
-
-            <h2>Our Menu</h2>
-
-            <div class="menu-items">
-
-                <article>
-
-                    <h3>Margherita Pizza</h3>
-
-                    <p>
-                        Fresh tomato, mozzarella cheese and basil.
-                    </p>
-
-                    <h4>₹299</h4>
-
-                </article>
-
-
-                <article>
-
-                    <h3>Farmhouse Pizza</h3>
-
-                    <p>
-                        Loaded with fresh vegetables and cheese.
-                    </p>
-
-                    <h4>₹399</h4>
-
-                </article>
-
-
-                <article>
-
-                    <h3>Paneer Pizza</h3>
-
-                    <p>
-                        Delicious paneer with vegetables and cheese.
-                    </p>
-
-                    <h4>₹449</h4>
-
-                </article>
-
-
-                <article>
-
-                    <h3>Cheese Burst Pizza</h3>
-
-                    <p>
-                        Soft pizza base filled with lots of cheese.
-                    </p>
-
-                    <h4>₹499</h4>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- Carousel -->
-
-        <section class="carousel-section">
-
-            <h2>Our Pizzas</h2>
-
-            <div id="pizzaCarousel" class="carousel slide" data-bs-ride="carousel">
-
-                <div class="carousel-inner">
-
-
-                    <div class="carousel-item active">
-
-                        <img src="https://img.magnific.com/free-photo/side-view-pizza-with-chopped-pepper-board-cookware_176474-3183.jpg?semt=ais_hybrid&w=740&q=80"
-                             class="d-block w-100"
-                             alt="Pizza">
-
-                    </div>
-
-
-                    <div class="carousel-item">
-
-                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1000"
-                             class="d-block w-100"
-                             alt="Pizza with vegetables">
-
-                    </div>
-
-
-                    <div class="carousel-item">
-
-                        <img src="https://marketplace.canva.com/DtAUs/MAG349DtAUs/1/tl/canva-a-delicious%2C-vibrant-veggie-pizza-with-a-golden-crust-and-melted-cheese-MAG349DtAUs.png"
-                             class="d-block w-100"
-                             alt="Cheese pizza">
-
-                    </div>
-
-
-                    <div class="carousel-item">
-
-                        <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=1000"
-                             class="d-block w-100"
-                             alt="Fresh pizza">
-
-                    </div>
-
-
-                    <div class="carousel-item">
-
-                        <img src="https://media.istockphoto.com/id/1393150881/photo/italian-pizza-margherita-with-cheese-and-tomato-sauce-on-the-board-on-grey-table-macro-close.jpg?s=612x612&w=0&k=20&c=kL0Vhg2XKBjEl__iG8sFv31WTiahdpLc3rTDtNZuD2g="
-                             class="d-block w-100"
-                             alt="Pizza served on a plate">
-
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Main navigation">
+            <div class="container">
+
+                <a class="navbar-brand" href="#home" aria-label="Pizza Restaurant home">
+                    <i class="bi bi-pie-chart-fill"></i>
+                    Pizza Restaurant
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu"
+                    aria-controls="navbarMenu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarMenu">
+
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#find">Find Us</a></li>
+                    </ul>
+
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
                     </div>
 
                 </div>
-
-
-                <button class="carousel-control-prev"
-                        type="button"
-                        data-bs-target="#pizzaCarousel"
-                        data-bs-slide="prev">
-
-                    <span class="carousel-control-prev-icon"></span>
-
-                </button>
-
-
-                <button class="carousel-control-next"
-                        type="button"
-                        data-bs-target="#pizzaCarousel"
-                        data-bs-slide="next">
-
-                    <span class="carousel-control-next-icon"></span>
-
-                </button>
-
             </div>
+        </nav>
+    </header>
 
+    <main>
+
+        <section id="home" class="hero" aria-label="Welcome to Pizza Restaurant">
+            <div class="hero-content">
+                <h1>Pizza Restaurant</h1>
+                <div class="hero-line"></div>
+                <p>
+                    Fresh ingredients, delicious flavours and
+                    unforgettable moments. Experience the taste
+                    of authentic pizza.
+                </p>
+                <a href="#menu" class="btn-main">Explore Our Menu</a>
+            </div>
         </section>
 
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="row align-items-center g-5">
 
-        <!-- Gallery -->
+                    <div class="col-lg-6">
+                        <span class="section-label">OUR STORY</span>
+                        <h2>About Us</h2>
+                        <div class="heading-line"></div>
 
-        <section id="gallery" class="gallery">
+                        <p>
+                            Welcome to Pizza Restaurant, where every pizza
+                            is made with passion and love. We believe that
+                            great food brings people together.
+                        </p>
 
-            <h2>Gallery</h2>
+                        <p>
+                            Our pizzas are prepared using fresh vegetables,
+                            premium cheese, delicious sauces and carefully
+                            selected ingredients. From classic Margherita
+                            to our special cheese burst pizzas, every bite
+                            is full of flavour.
+                        </p>
 
-            <div class="gallery-grid">
+                        <p>
+                            Our mission is simple: serve delicious food,
+                            provide friendly service and create memorable
+                            dining experiences for everyone.
+                        </p>
 
-                <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600"
-                     alt="Pizza">
+                        <a href="#menu" class="btn-main">Discover Our Menu</a>
+                    </div>
 
+                    <div class="col-lg-6">
+                        <div class="about-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=1000"
+                                alt="Freshly prepared Italian pizza with cheese and vegetables"
+                                loading="lazy">
+                        </div>
+                    </div>
 
-                <img src="https://marketplace.canva.com/DtAUs/MAG349DtAUs/1/tl/canva-a-delicious%2C-vibrant-veggie-pizza-with-a-golden-crust-and-melted-cheese-MAG349DtAUs.png"
-                     alt="Pizza">
-
-
-                
-
-
-                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
-                     alt="Pizza">
-
+                </div>
             </div>
-
         </section>
 
+        <section id="menu" class="menu-section section-padding">
+            <div class="container">
 
-        <!-- Find Us -->
+                <div class="section-heading">
+                    <span class="section-label">TASTE THE DIFFERENCE</span>
+                    <h2>Our Menu</h2>
+                    <div class="heading-line"></div>
+                    <p>Explore our delicious selection of freshly prepared pizzas.</p>
+                </div>
 
-        <section id="find" class="find">
+                <div class="row g-4">
 
-            <div class="contact">
+                    <div class="col-md-6 col-lg-4">
+                        <article class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=700"
+                                alt="Classic Margherita pizza" loading="lazy">
+                            <div class="menu-card-content">
+                                <h3>Margherita Pizza</h3>
+                                <p>Fresh tomato sauce, mozzarella cheese and aromatic basil.</p>
+                                <h4>₹299</h4>
+                            </div>
+                        </article>
+                    </div>
 
-                <h2>Find Us</h2>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700"
+                                alt="Farmhouse vegetable pizza" loading="lazy">
+                            <div class="menu-card-content">
+                                <h3>Farmhouse Pizza</h3>
+                                <p>A delicious combination of fresh vegetables and cheese.</p>
+                                <h4>₹399</h4>
+                            </div>
+                        </article>
+                    </div>
 
-                <p>Come and visit our restaurant.</p>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700"
+                                alt="Paneer and vegetable pizza" loading="lazy">
+                            <div class="menu-card-content">
+                                <h3>Paneer Pizza</h3>
+                                <p>Soft paneer cubes, fresh vegetables and special spices.</p>
+                                <h4>₹449</h4>
+                            </div>
+                        </article>
+                    </div>
 
-                <p>📍 Pune, Maharashtra</p>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=700"
+                                alt="Cheese burst pizza" loading="lazy">
+                            <div class="menu-card-content">
+                                <h3>Cheese Burst Pizza</h3>
+                                <p>Loaded with creamy melted cheese and a delicious crust.</p>
+                                <h4>₹499</h4>
+                            </div>
+                        </article>
+                    </div>
 
-                <p>📞 +91 98765 43210</p>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=700"
+                                alt="Spicy Italian pizza" loading="lazy">
+                            <div class="menu-card-content">
+                                <h3>Spicy Italian Pizza</h3>
+                                <p>A flavourful pizza with spicy sauce and fresh toppings.</p>
+                                <h4>₹429</h4>
+                            </div>
+                        </article>
+                    </div>
 
-                <p>✉️ pizzarestaurant@gmail.com</p>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?w=700"
+                                alt="Special loaded pizza" loading="lazy">
+                            <div class="menu-card-content">
+                                <h3>Special Pizza</h3>
+                                <p>Our signature pizza loaded with delicious ingredients.</p>
+                                <h4>₹549</h4>
+                            </div>
+                        </article>
+                    </div>
 
+                </div>
             </div>
+        </section>
 
+        <section class="carousel-section section-padding">
+            <div class="container">
 
-            <div class="map">
+                <div class="section-heading">
+                    <span class="section-label">MADE WITH LOVE</span>
+                    <h2>Our Delicious Pizzas</h2>
+                    <div class="heading-line"></div>
+                </div>
 
-                <iframe
-                    src="https://www.google.com/maps?q=Pune,Maharashtra&output=embed"
-                    width="100%"
-                    height="300"
-                    style="border:0;"
-                    allowfullscreen=""
-                    loading="lazy"
-                    title="Google Maps location of Pizza Restaurant">
-                </iframe>
+                <div id="pizzaCarousel" class="carousel slide" data-bs-ride="carousel">
 
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#pizzaCarousel" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#pizzaCarousel" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#pizzaCarousel" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#pizzaCarousel" data-bs-slide-to="3"
+                            aria-label="Slide 4"></button>
+                        <button type="button" data-bs-target="#pizzaCarousel" data-bs-slide-to="4"
+                            aria-label="Slide 5"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1400"
+                                class="d-block w-100" alt="Freshly baked vegetable pizza">
+                            <div class="carousel-caption">
+                                <h3>Freshly Baked Pizza</h3>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=1400"
+                                class="d-block w-100" alt="Classic Italian Margherita pizza">
+                            <div class="carousel-caption">
+                                <h3>Classic Margherita</h3>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1400"
+                                class="d-block w-100" alt="Delicious pizza with assorted toppings">
+                            <div class="carousel-caption">
+                                <h3>Loaded With Flavour</h3>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=1400"
+                                class="d-block w-100" alt="Cheesy freshly cooked pizza">
+                            <div class="carousel-caption">
+                                <h3>Cheese Lovers Special</h3>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=1400"
+                                class="d-block w-100" alt="Italian pizza served fresh">
+                            <div class="carousel-caption">
+                                <h3>Made Fresh Every Day</h3>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <button class="carousel-control-prev" type="button"
+                        data-bs-target="#pizzaCarousel" data-bs-slide="prev"
+                        aria-label="Previous pizza image">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button"
+                        data-bs-target="#pizzaCarousel" data-bs-slide="next"
+                        aria-label="Next pizza image">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </button>
+
+                </div>
             </div>
+        </section>
 
+        <section id="gallery" class="gallery-section section-padding">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">OUR FOOD GALLERY</span>
+                    <h2>Gallery</h2>
+                    <div class="heading-line"></div>
+                    <p>A glimpse of our delicious creations.</p>
+                </div>
+
+                <div class="gallery-grid">
+
+                    <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800"
+                        alt="Fresh tomato and cheese pizza" loading="lazy">
+
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800"
+                        alt="Italian pizza with fresh toppings" loading="lazy">
+
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                        alt="Pizza with vegetables and cheese" loading="lazy">
+
+                    <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=800"
+                        alt="Freshly baked cheesy pizza" loading="lazy">
+
+                    <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=800"
+                        alt="Delicious Italian pizza" loading="lazy">
+
+                    <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?w=800"
+                        alt="Restaurant special pizza" loading="lazy">
+
+                </div>
+            </div>
+        </section>
+
+        <section id="find" class="find-section section-padding">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">COME VISIT US</span>
+                    <h2>Find Us</h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-5">
+                        <div class="contact-info">
+
+                            <h3>Get In Touch</h3>
+                            <p>We would love to welcome you to our restaurant!</p>
+
+                            <div class="contact-item">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <div>
+                                    <h4>Address</h4>
+                                    <p>Pune, Maharashtra, India</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <i class="bi bi-telephone-fill"></i>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>+91 98765 43210</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <i class="bi bi-envelope-fill"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>pizzarestaurant@gmail.com</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <i class="bi bi-clock-fill"></i>
+                                <div>
+                                    <h4>Opening Hours</h4>
+                                    <p>Monday - Sunday: 11 AM - 11 PM</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="map-container">
+                            <iframe
+                                src="https://www.google.com/maps?q=Pune,Maharashtra,India&output=embed"
+                                width="100%"
+                                height="400"
+                                style="border:0"
+                                allowfullscreen
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Google Maps showing Pune, Maharashtra">
+                            </iframe>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
         </section>
 
     </main>
 
+    <footer class="site-footer">
+        <div class="container">
 
-    <!-- Footer -->
+            <div class="footer-content">
 
-    <footer>
+                <div>
+                    <h3><i class="bi bi-pie-chart-fill"></i> Pizza Restaurant</h3>
+                    <p>Fresh food. Great taste. Happy customers.</p>
+                </div>
 
-        <h3>Pizza Restaurant</h3>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#find">Find Us</a>
+                </div>
 
-        <p>Fresh food. Great taste. Happy customers.</p>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/" target="_blank"
+                        rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/" target="_blank"
+                        rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                </div>
 
-        <p>© 2026 Pizza Restaurant</p>
+            </div>
 
+            <div class="footer-bottom">
+                <p>© 2026 Pizza Restaurant. All Rights Reserved.</p>
+            </div>
+
+        </div>
     </footer>
-
-
-    <!-- Bootstrap JavaScript -->
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
-
 </html>

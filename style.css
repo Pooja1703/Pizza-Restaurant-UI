@@ -1,0 +1,520 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #292929;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: #171717;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, .18);
+}
+
+.site-header .navbar {
+    min-height: 76px;
+}
+
+.navbar-brand {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.navbar-brand i,
+.footer-brand i {
+    color: #ffbd39;
+}
+
+.navbar-nav {
+    gap: 15px;
+}
+
+.site-header .nav-link {
+    color: #fff;
+    font-weight: 500;
+}
+
+.site-header .nav-link:hover {
+    color: #ffbd39;
+}
+
+.social-links {
+    display: flex;
+    gap: 16px;
+}
+
+.social-links a {
+    color: #fff;
+    font-size: 19px;
+}
+
+.social-links a:hover,
+.footer-social a:hover {
+    color: #ffbd39;
+}
+
+.hero {
+    min-height: 720px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 120px 0 70px;
+    color: #fff;
+    background: url("https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=2000&q=90") center/cover no-repeat;
+}
+
+.hero-shade {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .58);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.eyebrow {
+    color: #d18b12;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.hero .eyebrow {
+    color: #ffca58;
+}
+
+.hero h1 {
+    font-size: clamp(46px, 6vw, 76px);
+    line-height: 1.08;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #ffbd39;
+}
+
+.hero-description {
+    max-width: 520px;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.section-space {
+    padding: 85px 0;
+}
+
+.section-title {
+    font-size: clamp(32px, 4vw, 42px);
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.title-line {
+    width: 75px;
+    height: 4px;
+    background: #ffbd39;
+    margin: 16px 0 24px;
+}
+
+.section-heading {
+    text-align: center;
+    margin: 0 auto 45px;
+    max-width: 650px;
+}
+
+.section-heading .title-line {
+    margin: 16px auto 20px;
+}
+
+.section-heading > p:last-child,
+.body-copy {
+    color: #696969;
+    line-height: 1.8;
+}
+
+.about-photo {
+    width: 100%;
+    height: 430px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.about-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.custom-button {
+    border-radius: 4px;
+    padding: 12px 22px;
+    margin-top: 8px;
+}
+
+.menu-section,
+.gallery-section {
+    background: #f7f5f1;
+}
+
+.menu-grid {
+    align-items: stretch;
+}
+
+.menu-grid > div {
+    display: flex;
+    min-width: 0;
+}
+
+.pizza-card {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .08);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.pizza-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .13);
+}
+
+.pizza-card > img {
+    width: 100%;
+    height: 235px;
+    object-fit: cover;
+}
+
+.pizza-card-body {
+    padding: 22px;
+}
+
+.pizza-card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.pizza-card-heading h3 {
+    font-size: 21px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.pizza-card-heading span {
+    color: #bd7900;
+    font-size: 19px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.pizza-card-body p {
+    color: #707070;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.pizza-carousel {
+    max-width: 1000px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.pizza-carousel .carousel-item img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+}
+
+.pizza-carousel .carousel-caption {
+    background: rgba(0, 0, 0, .58);
+    border-radius: 7px;
+    padding: 10px 15px;
+}
+
+.pizza-carousel .carousel-caption h3 {
+    margin: 0;
+    font-size: 23px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 230px;
+    gap: 18px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.gallery-grid img:first-child {
+    grid-row: span 2;
+}
+
+.gallery-grid img:nth-child(4) {
+    grid-column: span 2;
+}
+
+.contact-heading {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.contact-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.contact-detail > i {
+    color: #c7830a;
+    font-size: 23px;
+    min-width: 25px;
+}
+
+.contact-detail h4 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.contact-detail p {
+    color: #696969;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.map-frame {
+    width: 100%;
+    height: 410px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.map-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+.site-footer {
+    background: #171717;
+    color: #fff;
+    padding: 48px 0 18px;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 30px;
+}
+
+.footer-brand {
+    color: #fff;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.footer-main p {
+    color: #aaa;
+    margin: 10px 0 0;
+}
+
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+}
+
+.footer-nav a {
+    color: #eee;
+}
+
+.footer-nav a:hover {
+    color: #ffbd39;
+}
+
+.footer-social {
+    display: flex;
+    gap: 17px;
+    font-size: 21px;
+}
+
+.footer-social a {
+    color: #fff;
+}
+
+.copyright {
+    border-top: 1px solid #444;
+    padding-top: 18px;
+    text-align: center;
+    color: #aaa;
+    font-size: 14px;
+}
+
+@media (max-width: 991.98px) {
+    .navbar-nav {
+        align-items: flex-start;
+        padding-top: 12px;
+    }
+
+    .social-links {
+        padding: 12px 0 5px;
+    }
+
+    .hero {
+        min-height: 650px;
+    }
+
+    .footer-main {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .section-space {
+        padding: 60px 0;
+    }
+
+    .hero {
+        min-height: 590px;
+        background-position: 58% center;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .about-photo {
+        height: 330px;
+    }
+
+    .pizza-card > img {
+        height: 220px;
+    }
+
+    .pizza-carousel .carousel-item img {
+        height: 350px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 190px;
+        gap: 12px;
+    }
+
+    .gallery-grid img:first-child {
+        grid-row: auto;
+    }
+
+    .gallery-grid img:nth-child(4) {
+        grid-column: auto;
+    }
+
+    .map-frame {
+        height: 330px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .navbar-brand {
+        font-size: 20px;
+    }
+
+    .hero {
+        min-height: 540px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .pizza-card-heading h3 {
+        font-size: 18px;
+    }
+
+    .pizza-card-heading span {
+        font-size: 17px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 230px;
+    }
+
+    .pizza-carousel .carousel-item img {
+        height: 270px;
+    }
+
+    .pizza-carousel .carousel-caption h3 {
+        font-size: 17px;
+    }
+
+    .footer-nav {
+        gap: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
